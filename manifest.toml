@@ -53,12 +53,12 @@ ram.runtime = "200M"
 	autoupdate.asset = "^grafana_.*_linux_arm64.rpm$"
 
 	[resources.sources.standalone]
-	amd64.url = "https://dl.grafana.com/grafana/release/13.3.2/grafana_13.3.2_44555861735_linux_amd64.tar.gz"
-	amd64.sha256 = "e6f06cf4ad96a4809294c2e78d3ebe6bc42a79bff36ffe35eefbe502fc19aa87"
-	arm64.url = "https://dl.grafana.com/grafana/release/13.3.2/grafana_13.3.2_44555861735_linux_arm64.tar.gz"
-	arm64.sha256 = "366f33263bf92a615644b129cb1f465eb32d632e48c6157c1831ca0194385a56"
-	armhf.url = "https://dl.grafana.com/grafana/release/13.3.2/grafana_13.3.2_44555861735_linux_arm-7.tar.gz"
-	armhf.sha256 = "e47164b3111763057c9477f3c5730c63bde68a6eb3e0a4a9ea302101f1a2fae5"
+	amd64.url = "https://dl.grafana.com/grafana/release/13.4.0/grafana_13.4.0_47910217634_linux_amd64.tar.gz"
+	amd64.sha256 = "536489fe267a1679697abd4b389223e0ed3a58a94837590ca4cf422ffe8c8d23"
+	arm64.url = "https://dl.grafana.com/grafana/release/13.4.0/grafana_13.4.0_47910217634_linux_arm64.tar.gz"
+	arm64.sha256 = "83c3437a4033011f69aeee0400c482bf54bc7abcd14cd3535a3accb5fc4fbcf4"
+	armhf.url = "https://dl.grafana.com/grafana/release/13.4.0/grafana_13.4.0_47910217634_linux_arm-7.tar.gz"
+	armhf.sha256 = "dd0cd65198a529581a550d1a1256616b7a46eedb0c5e80537e5d43948c6385a0"
 
 	rename = "grafana"
 
