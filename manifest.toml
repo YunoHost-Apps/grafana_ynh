@@ -5,7 +5,7 @@ name = "Grafana"
 description.en = "Metric & analytic dashboards for monitoring"
 description.fr = "Tableaux de bord de supervision"
 
-version = "13.3.2~ynh1"
+version = "13.4.0~ynh1"
 
 maintainers = ["ewilly"]
 
@@ -46,8 +46,8 @@ ram.runtime = "200M"
 
 	[resources.sources.main]
 	# Just used for autoupdate alert
-	url = "https://github.com/grafana/grafana/releases/download/v13.3.2/grafana_13.3.2_44555861735_linux_arm64.rpm"
-	sha256 = "30739b717e3aba00a811777c2e9720374884f76f510dad94cca9fbb7c8cf0146"
+	url = "https://github.com/grafana/grafana/releases/download/v13.4.0/grafana_13.4.0_47910217634_linux_arm64.rpm"
+	sha256 = "45ff0eb0d515ac71cc0326a2638005be3b374ac4e3f4841ee96d4d2d5e9d3023"
 
 	autoupdate.strategy = "latest_github_release"
 	autoupdate.asset = "^grafana_.*_linux_arm64.rpm$"
